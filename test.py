@@ -1,3 +1,3 @@
 #script
 
-print("Hello World")
+printHello World")
